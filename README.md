@@ -10,6 +10,10 @@ This is original demonstration code accompanying my
 [engineering note](https://github.com/RibasomR/RibasomR/blob/main/articles/retrying-a-python-job-without-charging-twice.md).
 Credits are fictional units. The provider in the HTTP demo uppercases a string.
 
+The [Prefect example](examples/prefect-retries/) runs a separate failure scenario:
+the provider commits a receipt, the caller loses the response, and Prefect retries
+with the same operation key.
+
 ![Captured output of the Docker demo showing one reserved credit, a saved result, a replay and one consumed credit](assets/demo-output.png)
 
 ## The exercise
